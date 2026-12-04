@@ -1,9 +1,4 @@
 /home.html /index.html 301
 /history.html /story.html 301
 /history /story.html 301
-/music /music.html 301
-/videos /videos.html 301
-/news /news.html 301
-/contact /contact.html 301
-/links /links.html 301
 /news/* /news.html 302
