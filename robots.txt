@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rhymusic.com/sitemap.xml
